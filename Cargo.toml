@@ -1,0 +1,22 @@
+[package]
+name = "openstranded-common"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "GPL-3.0-or-later"
+description = "OpenStranded meta-crate: re-exports all openstranded-common-* domain types"
+repository = "https://github.com/OpenStranded/common"
+homepage = "https://github.com/OpenStranded/common"
+documentation = "https://docs.rs/openstranded-common"
+readme = "README.md"
+keywords = ["game", "stranded", "survival", "openstranded", "common"]
+categories = ["game-engines", "game-development", "wasm"]
+exclude = ["/.gitignore", "Cargo.lock"]
+
+[dependencies]
+openstranded-common-items = "0.1"
+openstranded-common-crafting = "0.1"
+openstranded-common-building = "0.1"
+openstranded-common-survival = "0.1"
+openstranded-common-objects = "0.1"
+openstranded-common-units = "0.1"
